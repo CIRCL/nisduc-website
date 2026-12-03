@@ -1,0 +1,308 @@
+{
+  "primary": [
+    {
+      "title": "Project",
+      "url": "project.html"
+    },
+    {
+      "title": "Partnership",
+      "url": "partnership.html"
+    },
+    {
+      "title": "Conferences",
+      "url": "events/conferences.html"
+    },
+    {
+      "title": "Publications",
+      "url": "publications.html"
+    },
+    {
+      "title": "News",
+      "url": "news.html"
+    },
+    {
+      "title": "Join us",
+      "url": "join-us.html"
+    },
+    {
+      "title": "Contact",
+      "url": "contact.html"
+    }
+  ],
+  "events": {
+    "label": "Conferences",
+    "parent": "events/conferences.html",
+    "heading": "Conference archive",
+    "links": [
+      {
+        "title": "2026",
+        "url": "fifth-conference.html"
+      },
+      {
+        "title": "2025",
+        "url": "fourth-conference.html"
+      },
+      {
+        "title": "2024",
+        "url": "third-conference.html"
+      },
+      {
+        "title": "2023",
+        "url": "second-conference.html"
+      },
+      {
+        "title": "2022",
+        "url": "first-conference.html"
+      }
+    ]
+  },
+  "fifth-conference": {
+    "label": "Conferences",
+    "parent": "events/conferences.html",
+    "heading": "2026 Conference",
+    "links": [
+      {
+        "title": "Overview",
+        "url": "fifth-conference.html"
+      },
+      {
+        "title": "Program",
+        "url": "fifth-conference/program.html"
+      },
+      {
+        "title": "Speakers",
+        "url": "fifth-conference/speakers.html"
+      },
+      {
+        "title": "Venue",
+        "url": "fifth-conference/venue.html"
+      },
+      {
+        "title": "Accommodation",
+        "url": "fifth-conference/accommodation.html"
+      },
+      {
+        "title": "Side events",
+        "url": "fifth-conference/side-events.html"
+      },
+      {
+        "title": "All conferences",
+        "url": "events/conferences.html"
+      }
+    ],
+    "year": "2026"
+  },
+  "forth-conference": {
+    "label": "Conferences",
+    "parent": "events/conferences.html",
+    "heading": "2025 Conference",
+    "links": [
+      {
+        "title": "Overview",
+        "url": "fourth-conference.html"
+      },
+      {
+        "title": "Program",
+        "url": "forth-conference/program.html"
+      },
+      {
+        "title": "Speakers",
+        "url": "forth-conference/speakers.html"
+      },
+      {
+        "title": "Venue",
+        "url": "forth-conference/venue.html"
+      },
+      {
+        "title": "Accommodation",
+        "url": "forth-conference/accommodation.html"
+      },
+      {
+        "title": "Side events",
+        "url": "forth-conference/side-events.html"
+      },
+      {
+        "title": "All conferences",
+        "url": "events/conferences.html"
+      }
+    ],
+    "year": "2025"
+  },
+  "third-conference": {
+    "label": "Conferences",
+    "parent": "events/conferences.html",
+    "heading": "2024 Conference",
+    "links": [
+      {
+        "title": "Overview",
+        "url": "third-conference.html"
+      },
+      {
+        "title": "Program",
+        "url": "third-conference/program.html"
+      },
+      {
+        "title": "Speakers",
+        "url": "third-conference/speakers.html"
+      },
+      {
+        "title": "Venue",
+        "url": "third-conference/venue.html"
+      },
+      {
+        "title": "Accommodation",
+        "url": "third-conference/accommodation.html"
+      },
+      {
+        "title": "Side events",
+        "url": "third-conference/side-events.html"
+      },
+      {
+        "title": "All conferences",
+        "url": "events/conferences.html"
+      }
+    ],
+    "year": "2024"
+  },
+  "second-conference": {
+    "label": "Conferences",
+    "parent": "events/conferences.html",
+    "heading": "2023 Conference",
+    "links": [
+      {
+        "title": "Overview",
+        "url": "second-conference.html"
+      },
+      {
+        "title": "Program",
+        "url": "second-conference/program.html"
+      },
+      {
+        "title": "Speakers",
+        "url": "second-conference/speakers.html"
+      },
+      {
+        "title": "Venue",
+        "url": "second-conference/venue.html"
+      },
+      {
+        "title": "Accommodation",
+        "url": "second-conference/accommodation.html"
+      },
+      {
+        "title": "Side events",
+        "url": "second-conference/side-events.html"
+      },
+      {
+        "title": "All conferences",
+        "url": "events/conferences.html"
+      }
+    ],
+    "year": "2023"
+  },
+  "first-conference": {
+    "label": "Conferences",
+    "parent": "events/conferences.html",
+    "heading": "2022 Conference",
+    "links": [
+      {
+        "title": "Overview",
+        "url": "first-conference.html"
+      },
+      {
+        "title": "Program",
+        "url": "first-conference/program.html"
+      },
+      {
+        "title": "Speakers",
+        "url": "first-conference/speakers.html"
+      },
+      {
+        "title": "Venue",
+        "url": "first-conference/venue.html"
+      },
+      {
+        "title": "NIS implementer training",
+        "url": "first-conference/nis-implementer-training-and-exam-pilot-session.html"
+      },
+      {
+        "title": "All conferences",
+        "url": "events/conferences.html"
+      }
+    ],
+    "year": "2022"
+  },
+  "project": {
+    "label": "Project",
+    "parent": "project.html",
+    "heading": "Project",
+    "links": [
+      {
+        "title": "Overview",
+        "url": "project.html"
+      },
+      {
+        "title": "Objectives",
+        "url": "project/objectives.html"
+      },
+      {
+        "title": "Details",
+        "url": "details.html"
+      },
+      {
+        "title": "Activities",
+        "url": "project/activities.html"
+      }
+    ]
+  },
+  "partnership": {
+    "label": "Partnership",
+    "parent": "partnership.html",
+    "heading": "Partnership",
+    "links": [
+      {
+        "title": "Overview",
+        "url": "partnership.html"
+      },
+      {
+        "title": "BIPT",
+        "url": "partnership/bipt.html"
+      },
+      {
+        "title": "ILR",
+        "url": "partnership/ilr.html"
+      },
+      {
+        "title": "LIST",
+        "url": "partnership/list.html"
+      },
+      {
+        "title": "RDI",
+        "url": "partnership/rdi.html"
+      },
+      {
+        "title": "CCB",
+        "url": "partnership/ip/ccb.html"
+      },
+      {
+        "title": "LHC",
+        "url": "partnership/ip/lhc.html"
+      }
+    ]
+  },
+  "publications": {
+    "label": "Publications",
+    "parent": "publications.html",
+    "heading": "Publications",
+    "links": [
+      {
+        "title": "Overview",
+        "url": "publications.html"
+      },
+      {
+        "title": "NISDUC lessons learnt",
+        "url": "publications/nisduc-lessons-learnt.html"
+      }
+    ]
+  }
+}

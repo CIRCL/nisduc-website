@@ -1,0 +1,7 @@
+{{- /* Keep the source photos in the repository. Publish web-size copies at their
+        original URLs so the Pages artifact stays below the site size limit. */ -}}
+{{- range resources.Match "archive/**/*.jpg" -}}
+  {{- $photo := .Fit "2400x2400 q86 jpg" -}}
+  {{- $publicPath := replaceRE "^/?archive/" "" .Name -}}
+  {{- (resources.Copy $publicPath $photo).Publish -}}
+{{- end -}}

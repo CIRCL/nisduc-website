@@ -1,0 +1,49 @@
+{{- if .Params.redirect -}}
+  {{ partial "redirect.html" (strings.TrimPrefix "/" .Params.redirect | relURL) }}
+{{- else -}}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ .Title }}{{ if ne .Title site.Title }} | {{ site.Title }}{{ end }}</title>
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" href="{{ "fileadmin/files/logos/favicon.ico" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+</head>
+<body id="top">
+  <a class="skip-link" href="#page-content">Skip to content</a>
+  <header class="site-header" id="page-header">
+    <div class="shell header-layout">
+      <a class="brand" href="{{ "index.html" | relURL }}" aria-label="NISDUC home">
+        <img src="{{ "fileadmin/files/logos/logo_NISDUC_RVB_orange.png" | relURL }}" alt="NISDUC" width="192" height="52">
+      </a>
+      <nav class="site-nav" id="mainnavigation" aria-label="Main navigation">
+        {{- $current := .RelPermalink }}
+        {{- $group := index site.Data.navigation (.Params.navigation | default "") }}
+        {{- range site.Data.navigation.primary }}
+          {{- $href := .url | relURL }}
+          <a href="{{ $href }}"{{ if eq $current $href }} aria-current="page"{{ else if and $group (eq $group.parent .url) }} class="active"{{ end }}>{{ .title }}</a>
+        {{- end }}
+      </nav>
+    </div>
+  </header>
+  {{ block "main" . }}{{ end }}
+  <footer class="site-footer" id="page-footer">
+    <div class="shell footer-layout">
+      <div>
+        <strong>NIS Directive User Community</strong>
+        <p>Funded by the Connecting Europe Facility (CEF) in Telecom under grant agreement INEA/CEF/ICT/A2019/2072562.</p>
+        <p class="copyright">© Luxembourg Institute of Science and Technology, Institut Luxembourgeois de Régulation, Belgian Institute for Postal Services and Telecommunications, and Luxembourg House of Cybersecurity.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="{{ "legal-notice.html" | relURL }}">Legal notice</a>
+        <a href="{{ "privacy-notice.html" | relURL }}">Privacy notice</a>
+        <a href="{{ "contact.html" | relURL }}">Contact</a>
+      </nav>
+      <img class="funding-logo" src="{{ "fileadmin/_processed_/9/f/csm_en_horizontal_cef_logo_2_a07cbd1a5d.png" | relURL }}" alt="Co-financed by the Connecting Europe Facility of the European Union" loading="lazy">
+    </div>
+  </footer>
+</body>
+</html>
+{{- end -}}

@@ -1,0 +1,33 @@
+{{ define "main" }}
+  {{- $group := index site.Data.navigation (.Params.navigation | default "") }}
+  {{- $current := .RelPermalink }}
+  <div class="page-banner">
+    <div class="shell">
+      {{ with $group }}
+        {{ if ne $current (.parent | relURL) }}
+          <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{{ .parent | relURL }}">{{ .label }}</a>{{ if .year }} <span aria-hidden="true">/</span> <span>{{ .year }}</span>{{ end }}</nav>
+        {{ end }}
+      {{ end }}
+      <h1>{{ .Title }}</h1>
+    </div>
+  </div>
+  <div class="shell content-layout{{ if $group }} with-navigation{{ end }}">
+    {{ with $group }}
+    <aside class="section-sidebar">
+      <nav class="section-nav" aria-label="{{ .label }}">
+        <h2>{{ .heading }}</h2>
+        {{ range .links }}
+          {{ $href := .url | relURL }}
+          <a href="{{ $href }}"{{ if eq $current $href }} aria-current="page"{{ end }}>{{ .title }}</a>
+        {{ end }}
+      </nav>
+    </aside>
+    {{ end }}
+    <main class="article{{ if eq (path.Base .RelPermalink) "speakers.html" }} speakers{{ end }}{{ if eq (path.Base .RelPermalink) "third-conference.html" }} conference-gallery{{ end }}" id="page-content">
+      {{ if eq (path.Base .RelPermalink) "third-conference.html" }}
+        {{ partial "publish-archive-photos.html" }}
+      {{ end }}
+      {{ .Content }}
+    </main>
+  </div>
+{{ end }}
