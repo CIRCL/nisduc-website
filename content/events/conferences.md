@@ -9,7 +9,13 @@ aliases = ["/events/conferences/"]
 
 Two conferences open to OESs, DSPs, NCAs, SPOCs, sectoral associations, cybersecurity institutions and other relevant actors will be organised. These conferences will aim not only to share knowledge, exchange experience and improve the training and certification scheme but also to develop a community of practice around the NIS Directive, while promoting the results of NISDUC.
 
-Make sure you put these date in your agenda:
+## Upcoming conference
+
+**[Sixth NISDUC Conference (2027)](../sixth-conference.html)**
+
+Dates and location will be announced soon.
+
+## Conference archive
 
 - **[First NISDUC Conference, in Luxembourg, Luxembourg](../first-conference.html)**
   - 10-11 May 2022
@@ -21,5 +27,3 @@ Make sure you put these date in your agenda:
   - 6-7 May 2025
 - **[Fifth NISDUC Conference in Brussels, Belgium.](../fifth-conference.html)**
   - 19-20 May 2026
-- **Sixth NISDUC conference will take place in the Hague, The Netherlands.**
-  - 11-12 May 2027
