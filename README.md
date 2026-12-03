@@ -2,6 +2,8 @@
 
 The [NISDUC website](https://www.nisduc.eu/) is built with Hugo. Pages live in `content/` and share the responsive layouts in `layouts/`. The conference archive includes the original programs, speaker biographies, venues, side events, presentation downloads, and photo galleries.
 
+Prebuilt is available at [https://circl.github.io/nisduc-website/](https://circl.github.io/nisduc-website/)
+
 ## Develop locally
 
 Use Hugo 0.147.9 and Python 3. No package installation is needed for the site check. On Linux, the following commands install the pinned Hugo release in a local directory and start the development server.
