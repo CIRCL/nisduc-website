@@ -1,0 +1,11 @@
+<ol class="news-list" id="news-container-32" role="list">
+  {{- range sort .Page.Params.entries "date" "desc" }}
+  <li class="news-list-item">
+    <time datetime="{{ .date }}">{{ time.Format "2 January 2006" .date }}</time>
+    <div>
+      <h2><a href="{{ .url | relURL }}">{{ .title }}</a></h2>
+      <p>{{ .summary }}</p>
+    </div>
+  </li>
+  {{- end }}
+</ol>
