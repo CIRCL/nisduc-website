@@ -32,8 +32,12 @@
   "events": {
     "label": "Conferences",
     "parent": "events/conferences.html",
-    "heading": "Conference archive",
+    "heading": "Conferences by year",
     "links": [
+      {
+        "title": "2027",
+        "url": "sixth-conference.html"
+      },
       {
         "title": "2026",
         "url": "fifth-conference.html"
