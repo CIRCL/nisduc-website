@@ -1,0 +1,17 @@
+baseURL = 'https://www.nisduc.eu/'
+languageCode = 'en'
+title = 'NISDUC'
+disableKinds = ['section', 'taxonomy', 'term', 'RSS', 'sitemap']
+enableRobotsTXT = true
+
+[markup.goldmark.renderer]
+# Archived schedules use merged cells, and some external links target legacy anchors.
+unsafe = true
+
+[module]
+  [[module.mounts]]
+    source = 'static'
+    target = 'static'
+  [[module.mounts]]
+    source = 'scripts/2026/output'
+    target = 'static/scripts/2026/output'

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Continue to NISDUC</title>
+  <meta http-equiv="refresh" content="0; url={{ . }}">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ . }}">
+</head>
+<body>
+  <p>Continue to <a id="redirect" href="{{ . }}">NISDUC</a>.</p>
+  <script>
+    const destination = new URL(document.getElementById("redirect").href);
+    destination.search = location.search;
+    destination.hash = location.hash;
+    location.replace(destination);
+  </script>
+</body>
+</html>
