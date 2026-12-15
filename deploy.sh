@@ -1,6 +1,6 @@
 #!/bin/bash
 # Build the Hugo site and deploy it.
-# Usage: ./build.sh <deploy-user>
+# Usage: ./deploy.sh <deploy-user>
 set -euo pipefail
 
 if [ $# -ne 1 ] || [ -z "$1" ]; then
