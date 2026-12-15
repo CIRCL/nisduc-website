@@ -13,7 +13,7 @@ Two conferences open to OESs, DSPs, NCAs, SPOCs, sectoral associations, cybersec
 
 **[Sixth NISDUC Conference (2027)](../sixth-conference.html)**
 
-Dates and location will be announced soon.
+11 & 12 May 2027 in The Hague, the Netherlands. [Submit a presentation proposal](../news7.html) by 7 February 2027.
 
 ## Conference archive
 
