@@ -4,6 +4,12 @@ url = "/news.html"
 aliases = ["/news/"]
 
 [[entries]]
+title = "Request for Presentations: NISDUC 2027 Conference"
+date = "2026-12-14"
+url = "news7.html"
+summary = "Submit a presentation proposal for the 2027 edition in The Hague by 7 February 2027."
+
+[[entries]]
 title = "Dates announced for the Fourth NISDUC Conference"
 date = "2024-10-14"
 url = "news6.html"

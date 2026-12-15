@@ -5,4 +5,16 @@ url = "/sixth-conference.html"
 aliases = ["/sixth-conference/"]
 +++
 
-The sixth NISDUC Conference will take place in 2027. Dates and location will be announced soon.
+**Building Resilient Digital Futures Together**
+
+**11 & 12 May 2027**
+
+The Hague - the Netherlands
+
+The program will be announced soon.
+
+## Request for presentations
+
+We invite professionals, researchers, policymakers, educators, industry experts, and innovators to submit presentation proposals. The submission deadline is **7 February 2027**.
+
+[Read the request for presentations](news7.html)
