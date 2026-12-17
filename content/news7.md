@@ -27,7 +27,7 @@ Presentation proposals may include, but are not limited to, these tracks:
 - Digital risk management
 - Cybersecurity and the human factor
 
-The subject of your presentation must be related to sharing best practices and experiences with the implementation of the NIS Directive. All presentations must be between 30 and 45 minutes.
+The subject of your presentation must be related to sharing best practices and experiences with the implementation of the NIS2 Directive. All presentations must be between 30 and 45 minutes.
 
 ### Submission requirements
 
