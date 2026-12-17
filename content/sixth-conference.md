@@ -18,3 +18,7 @@ The program will be announced soon.
 We invite professionals, researchers, policymakers, educators, industry experts, and innovators to submit presentation proposals. The submission deadline is **7 February 2027**.
 
 [Read the request for presentations](news7.html)
+
+## Save the date
+
+[Save the date: NISDUC 2027 May 11 and 12 in The Hague, Netherlands.](news8.html)
